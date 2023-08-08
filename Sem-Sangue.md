@@ -1,1 +1,3 @@
+![Sem Sangue](https://github.com/LVRodrigues/no-blood/blob/main/extras/no-blood-github.png?raw=true)
+
 Ainda em desenvolvimento...
